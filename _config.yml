@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) ayarı: bu dosyalar yayınlanmaz. "_" ile başlayan klasörler zaten yayınlanmaz.
+exclude:
+  - OKU_BENI.md
+  - firebase.json
